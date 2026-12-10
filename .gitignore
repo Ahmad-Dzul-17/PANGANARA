@@ -1,0 +1,8 @@
+.vercel
+config
+auth
+api
+database
+vendor
+composer.lock
+composer.json
