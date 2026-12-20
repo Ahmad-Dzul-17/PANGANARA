@@ -202,6 +202,6 @@ Jangan melakukan commit terhadap `.env`, API key, password, data pengguna, atau 
 |---|---|
 | Vida Rizki Prasetyo | Project Manager |
 | Ahmad Dzulfikar T H | Frontend Developer |
-| Tubagus Zaina A B | Backend Developer |
+| Tubagus Zaina Al-Arifin Bahri | Backend Developer |
 | Achsan Ariansyah H | System Architect |
 | Muhammad Lutfi Fazlullah | QA Engineer |
